@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neon Arcade — Privacy Policy / 개인정보처리방침</title>
+<style>
+  :root {
+    --bg: #0b0d10;
+    --fg: #e6e9ef;
+    --muted: #9aa3b2;
+    --accent: #00ffff;
+    --accent2: #ff00ff;
+    --card: #14171c;
+    --border: #2a2f3a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue",
+                 "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    line-height: 1.65;
+    font-size: 16px;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+  }
+  header {
+    text-align: center;
+    padding: 40px 0 24px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 32px;
+  }
+  header h1 {
+    margin: 0 0 8px;
+    font-size: 28px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  header .sub {
+    color: var(--muted);
+    font-size: 14px;
+  }
+  .lang-toggle {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin: 20px 0 32px;
+  }
+  .lang-toggle button {
+    background: var(--card);
+    color: var(--fg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 8px 18px;
+    font-size: 14px;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .lang-toggle button.active {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  section.lang { display: none; }
+  section.lang.active { display: block; }
+  h2 {
+    color: var(--accent);
+    font-size: 20px;
+    margin: 36px 0 12px;
+    border-left: 3px solid var(--accent);
+    padding-left: 12px;
+  }
+  h3 {
+    color: var(--fg);
+    font-size: 16px;
+    margin: 20px 0 8px;
+  }
+  p, li { color: var(--fg); }
+  .muted { color: var(--muted); font-size: 14px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); }
+  a:hover { color: var(--accent2); }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 20px;
+    font-size: 14px;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th { background: var(--card); color: var(--accent); font-weight: 600; }
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  code {
+    background: var(--card);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Neon Arcade</h1>
+  <div class="sub">Privacy Policy / 개인정보처리방침</div>
+</header>
+
+<div class="lang-toggle">
+  <button id="btn-ko" class="active" onclick="setLang('ko')">한국어</button>
+  <button id="btn-en" onclick="setLang('en')">English</button>
+</div>
+
+<!-- ============================================================ -->
+<!-- KOREAN -->
+<!-- ============================================================ -->
+<section id="lang-ko" class="lang active">
+
+<p class="muted">최종 수정: 2026년 5월 8일</p>
+
+<p>RiverGameForge(이하 "개발자")는 모바일 게임 <strong>Neon Arcade</strong>(이하 "본 앱")를
+이용하시는 분들의 개인정보를 소중하게 여기며, 「개인정보 보호법」 및 관련 법령을 준수합니다.
+본 방침은 본 앱이 어떤 정보를 수집하고, 어떻게 사용하며, 어디에 저장·전송하는지에 대해 설명합니다.</p>
+
+<h2>1. 수집하는 정보</h2>
+
+<h3>가. 자동으로 수집되는 정보</h3>
+<table>
+  <tr><th>항목</th><th>설명</th></tr>
+  <tr>
+    <td>기기 식별자</td>
+    <td>안드로이드 운영체제가 제공하는 기기 고유 ID. 익명 계정 생성·로그인에만 사용.</td>
+  </tr>
+  <tr>
+    <td>광고 ID(GAID)</td>
+    <td>구글 AdMob이 광고 송출 및 빈도 제한을 위해 자동 수집. 본 앱이 직접 보관하지 않음.</td>
+  </tr>
+</table>
+
+<h3>나. 사용자가 직접 입력하는 정보</h3>
+<table>
+  <tr><th>항목</th><th>설명</th></tr>
+  <tr>
+    <td>닉네임</td>
+    <td>랭킹판에 표시할 사용자 지정 문자열. 임의 닉네임 자동 생성도 가능.</td>
+  </tr>
+</table>
+
+<h3>다. 게임 진행 데이터</h3>
+<table>
+  <tr><th>항목</th><th>설명</th></tr>
+  <tr>
+    <td>게임별 최고점</td>
+    <td>19개 미니게임 각각의 개인 최고 점수.</td>
+  </tr>
+  <tr>
+    <td>총 누적 점수</td>
+    <td>모든 게임에서 획득한 점수의 합.</td>
+  </tr>
+  <tr>
+    <td>플레이 횟수</td>
+    <td>총 게임 플레이 횟수. 광고 빈도 산정에 사용.</td>
+  </tr>
+  <tr>
+    <td>로컬 설정</td>
+    <td>음향·진동·화질 설정. 사용자 기기에만 저장, 서버 전송 X.</td>
+  </tr>
+</table>
+
+<p class="muted">본 앱은 <strong>실제 이메일·이름·전화번호·주소·결제 정보·위치 정보·연락처·카메라·마이크 등을 일절 수집하지 않습니다.</strong>
+인증을 위한 이메일·비밀번호는 기기 식별자에서 자동 생성된 가상 값으로, 사용자의 개인 이메일이 아닙니다.</p>
+
+<h2>2. 수집·이용 목적</h2>
+<ul>
+  <li>익명 계정 자동 생성 및 로그인</li>
+  <li>전체 사용자 랭킹 표시 및 개인 최고점 동기화</li>
+  <li>광고 송출 및 광고 빈도 조정 (구글 AdMob)</li>
+  <li>이어하기(보상형 광고 시청 시) 기능 제공</li>
+  <li>앱 안정성 및 서비스 품질 개선</li>
+</ul>
+
+<h2>3. 제3자 서비스 및 데이터 전송</h2>
+<p>본 앱은 다음 외부 서비스를 사용하며, 각 서비스의 개인정보 처리방침을 별도로 준수합니다.</p>
+
+<h3>가. Google AdMob (광고 송출)</h3>
+<ul>
+  <li>제공자: Google LLC (미국)</li>
+  <li>전송 데이터: 광고 ID(GAID), 기기·앱 정보(OS 버전, 화면 크기 등)</li>
+  <li>목적: 맞춤형 광고 송출, 광고 빈도 제한, 부정 클릭 방지</li>
+  <li>약관: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a></li>
+</ul>
+
+<h3>나. Supabase (랭킹 백엔드)</h3>
+<ul>
+  <li>제공자: Supabase Inc. (미국)</li>
+  <li>전송 데이터: 익명 계정 ID, 닉네임, 게임별 최고점, 총 누적 점수, 플레이 횟수</li>
+  <li>목적: 글로벌 랭킹 표시, 멀티 기기 점수 동기화</li>
+  <li>약관: <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase Privacy Policy</a></li>
+</ul>
+
+<h2>4. 데이터 보유 기간</h2>
+<ul>
+  <li><strong>로컬 데이터</strong>(설정·임시 저장): 사용자가 앱을 삭제하면 함께 삭제됨.</li>
+  <li><strong>서버 데이터</strong>(닉네임·점수·익명 계정): 사용자가 직접 삭제를 요청하기 전까지 보관.</li>
+  <li>관련 법령에 따른 보존 의무가 있는 경우 해당 기간 동안 별도 보관할 수 있음.</li>
+</ul>
+
+<h2>5. 사용자 권리 및 데이터 삭제</h2>
+<p>사용자는 「개인정보 보호법」에 따라 다음의 권리를 행사할 수 있습니다.</p>
+<ul>
+  <li>개인정보 열람·정정·삭제 요청</li>
+  <li>처리 정지 요청</li>
+  <li>동의 철회</li>
+</ul>
+<p>본인의 데이터(랭킹 점수, 닉네임, 익명 계정) 삭제를 원하시면 아래 이메일로 요청해주세요.
+요청 접수 후 영업일 기준 7일 이내에 처리됩니다.</p>
+
+<h2>6. 아동의 개인정보 보호</h2>
+<p>본 앱은 만 13세 이상을 대상으로 합니다. 만 14세 미만 아동의 개인정보는 의도적으로 수집하지 않으며,
+법정대리인의 동의 없이 수집된 사실이 확인될 경우 즉시 삭제 조치합니다.</p>
+
+<h2>7. 데이터 보안</h2>
+<ul>
+  <li>서버와의 모든 통신은 HTTPS(TLS)로 암호화됩니다.</li>
+  <li>비밀번호는 평문으로 저장되지 않으며, 결정론적 해시 기반으로 자동 생성됩니다.</li>
+  <li>접근 권한은 인증된 본인 계정으로만 제한됩니다(Row Level Security).</li>
+</ul>
+
+<h2>8. 본 방침의 변경</h2>
+<p>법령·서비스 변경에 따라 본 방침이 개정될 수 있습니다. 중요한 변경 사항은 앱 내 공지 또는 본 페이지를 통해 안내합니다.</p>
+
+<h2>9. 문의처</h2>
+<p>개인정보 관련 문의·요청·신고:</p>
+<ul>
+  <li>개발자: <strong>RiverGameForge</strong></li>
+  <li>이메일: <a href="mailto:rivergameforge@gmail.com">rivergameforge@gmail.com</a></li>
+</ul>
+
+<p class="muted">또한, 개인정보 침해 관련 신고·상담은 아래 기관에 하실 수 있습니다.</p>
+<ul class="muted">
+  <li>개인정보보호위원회 (privacy.go.kr / 국번없이 182)</li>
+  <li>개인정보분쟁조정위원회 (kopico.go.kr / 1833-6972)</li>
+  <li>대검찰청 사이버범죄수사단 (spo.go.kr / 02-3480-3573)</li>
+  <li>경찰청 사이버수사국 (ecrm.cyber.go.kr / 국번없이 182)</li>
+</ul>
+
+</section>
+
+<!-- ============================================================ -->
+<!-- ENGLISH -->
+<!-- ============================================================ -->
+<section id="lang-en" class="lang">
+
+<p class="muted">Last updated: May 8, 2026</p>
+
+<p>RiverGameForge ("we", "us", or "developer") values the privacy of players of the mobile game
+<strong>Neon Arcade</strong> (the "App"). This Privacy Policy explains what information we collect,
+how we use it, and where it is stored or transmitted. We comply with the Republic of Korea's
+Personal Information Protection Act (PIPA) and equivalent international standards.</p>
+
+<h2>1. Information We Collect</h2>
+
+<h3>a. Automatically Collected</h3>
+<table>
+  <tr><th>Item</th><th>Description</th></tr>
+  <tr>
+    <td>Device Identifier</td>
+    <td>Unique device ID provided by the Android OS. Used solely for anonymous account creation/login.</td>
+  </tr>
+  <tr>
+    <td>Advertising ID (GAID)</td>
+    <td>Collected by Google AdMob for ad delivery and frequency capping. We do not directly store this.</td>
+  </tr>
+</table>
+
+<h3>b. User-Provided</h3>
+<table>
+  <tr><th>Item</th><th>Description</th></tr>
+  <tr>
+    <td>Nickname</td>
+    <td>User-chosen display name shown on leaderboards. Random nicknames are auto-generated by default.</td>
+  </tr>
+</table>
+
+<h3>c. Gameplay Data</h3>
+<table>
+  <tr><th>Item</th><th>Description</th></tr>
+  <tr>
+    <td>Per-game High Scores</td>
+    <td>Best score for each of the 19 mini-games.</td>
+  </tr>
+  <tr>
+    <td>Total Score</td>
+    <td>Sum of points across all games.</td>
+  </tr>
+  <tr>
+    <td>Games Played Count</td>
+    <td>Total number of plays. Used for ad frequency calculation.</td>
+  </tr>
+  <tr>
+    <td>Local Settings</td>
+    <td>Sound, haptic, and quality preferences. Stored on device only, not transmitted.</td>
+  </tr>
+</table>
+
+<p class="muted">We do <strong>not</strong> collect real email addresses, real names, phone numbers,
+physical addresses, payment information, location data, contacts, camera, or microphone access.
+The email/password used for authentication is automatically derived from the device identifier and
+is not your personal email.</p>
+
+<h2>2. Purposes of Collection and Use</h2>
+<ul>
+  <li>Anonymous account creation and login</li>
+  <li>Global leaderboard display and personal high-score sync</li>
+  <li>Advertisement delivery and frequency capping (Google AdMob)</li>
+  <li>Continue feature via rewarded ad viewing</li>
+  <li>App stability and service quality improvements</li>
+</ul>
+
+<h2>3. Third-Party Services and Data Transfer</h2>
+<p>The App uses the following external services. Each is governed by its own privacy policy.</p>
+
+<h3>a. Google AdMob (Ad Delivery)</h3>
+<ul>
+  <li>Provider: Google LLC (USA)</li>
+  <li>Data Transmitted: Advertising ID (GAID), device/app metadata (OS version, screen size, etc.)</li>
+  <li>Purpose: Personalized ad serving, frequency capping, fraud prevention</li>
+  <li>Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+</ul>
+
+<h3>b. Supabase (Leaderboard Backend)</h3>
+<ul>
+  <li>Provider: Supabase Inc. (USA)</li>
+  <li>Data Transmitted: Anonymous account ID, nickname, per-game high scores, total score, games played count</li>
+  <li>Purpose: Global leaderboard display, multi-device score sync</li>
+  <li>Policy: <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase Privacy Policy</a></li>
+</ul>
+
+<h2>4. Data Retention</h2>
+<ul>
+  <li><strong>Local data</strong> (settings, temp save): deleted when the user uninstalls the App.</li>
+  <li><strong>Server data</strong> (nickname, scores, anonymous account): retained until the user requests deletion.</li>
+  <li>If retention is required by law, the data may be kept for the legally mandated period.</li>
+</ul>
+
+<h2>5. User Rights and Data Deletion</h2>
+<p>Under PIPA and equivalent regulations, you have the right to:</p>
+<ul>
+  <li>Request access to, correction of, or deletion of your personal information</li>
+  <li>Request a halt of processing</li>
+  <li>Withdraw consent</li>
+</ul>
+<p>To delete your data (leaderboard scores, nickname, anonymous account), contact the email below.
+Requests are processed within 7 business days.</p>
+
+<h2>6. Children's Privacy</h2>
+<p>The App is intended for users aged 13 and older. We do not knowingly collect personal data from
+children under 14, and any such data discovered will be promptly deleted in accordance with applicable law.</p>
+
+<h2>7. Data Security</h2>
+<ul>
+  <li>All server communication is encrypted via HTTPS (TLS).</li>
+  <li>Passwords are not stored in plaintext; they are derived deterministically via hashing.</li>
+  <li>Access is restricted to the authenticated account owner via Row Level Security.</li>
+</ul>
+
+<h2>8. Changes to This Policy</h2>
+<p>This Policy may be updated to reflect changes in law or service. Material changes will be
+announced via in-app notice or on this page.</p>
+
+<h2>9. Contact</h2>
+<p>For questions, requests, or complaints regarding personal information:</p>
+<ul>
+  <li>Developer: <strong>RiverGameForge</strong></li>
+  <li>Email: <a href="mailto:rivergameforge@gmail.com">rivergameforge@gmail.com</a></li>
+</ul>
+
+</section>
+
+<footer>
+  &copy; 2026 RiverGameForge. All rights reserved.
+</footer>
+
+</div>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('section.lang').forEach(s => s.classList.remove('active'));
+    document.getElementById('lang-' + lang).classList.add('active');
+    document.querySelectorAll('.lang-toggle button').forEach(b => b.classList.remove('active'));
+    document.getElementById('btn-' + lang).classList.add('active');
+    document.documentElement.lang = lang;
+  }
+  // 브라우저 언어 자동 감지 (한국어가 아니면 영어로 시작)
+  const navLang = (navigator.language || 'en').toLowerCase();
+  if (!navLang.startsWith('ko')) setLang('en');
+</script>
+
+</body>
+</html>
